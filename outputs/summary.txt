@@ -1,0 +1,3 @@
+Total Sales: 10888624
+Top Performing Category: Electronics
+Charts show time-based trends and category-wise comparison.
