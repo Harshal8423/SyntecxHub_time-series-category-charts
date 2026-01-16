@@ -4,4 +4,8 @@ def generate_summary(df, output_file):
     with open(output_file, 'w') as f:
         f.write(f"Total Sales: {total_sales}\n")
         f.write(f"Top Performing Category: {top_category}\n")
-        f.write("Charts show time-based trends and category-wise comparison.")
+        
+        f.write("Chart Justification:\n")
+        f.write("- Line charts are used to visualize sales trends over time.\n")
+        f.write("- Bar charts compare total sales across categories clearly.\n")
+        f.write("- Pie charts show proportional sales contribution by category.\n")
